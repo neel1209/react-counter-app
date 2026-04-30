@@ -17,7 +17,6 @@ A simple counter application built to practice React's useState hook.
 
 - How useState stores and updates component state
 - How re-renders are triggered by state changes
-- Separating UI logic from state management
 
 ## Run Locally
 
